@@ -2,6 +2,18 @@
 
 A single-channel EEG device that detects attention lapses in real time, running entirely on an Arduino UNO R4 Minima. Designed for jobs requiring constant vigilance, like air traffic control. After a short personal calibration, it tracks an attention score and raises an alert (the LED lights up and a buzzer beeps) when the score stays low for 5 seconds.
 
+![Setup](images/setup.jpg)
+
+## Output
+
+Guided calibration in the Serial Monitor:
+
+![Calibration](images/calibration.png)
+
+Live attention score while monitoring:
+
+![Attention score](images/attention.png)
+
 ## Hardware
 
 - Arduino UNO R4 Minima
